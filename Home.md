@@ -65,7 +65,7 @@
 
 | Name  | Description  |
 | ------------- | ------------- |
-| [[$|jsToolboxMJK.$]]  | Gets the jQuery object / function.  |
+| [[$|jsToolboxMJK.jQuery]]  | Gets the jQuery object / function.  |
 | [[body|jsToolboxMJK.body]]  | Gets the jQuery selector for the BODY-tag of the current HTML document.  |
 | [[head|jsToolboxMJK.head]]  | Gets the jQuery selector for the HEAD-tag of the current HTML document.  |
 | [[jQuery|jsToolboxMJK.jQuery]]  | Gets the jQuery object / function.  |
