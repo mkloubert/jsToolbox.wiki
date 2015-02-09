@@ -55,6 +55,7 @@
 | [[isFunc()|jsToolboxMJK.funcs.isFunc()]]  | Checks if an object is a function or not.  |
 | [[isJQuery()|jsToolboxMJK.funcs.isJQuery()]]  | Checks if an object is a jQuery object or not.  |
 | [[isString()|jsToolboxMJK.funcs.isString()]]  | Checks if an object is a string or not.  |
+| [[registerForFileUpload()|jsToolboxMJK.funcs.registerForFileUpload()]]  | Registers a HTML form for custom file upload handling.  |
 | [[toStringSafe()|jsToolboxMJK.funcs.toStringSafe()]]  | Converts/casts an object to a non-(null) string.  |
 | [[trim()|jsToolboxMJK.funcs.trim()]]  | Trims the whitespaces of a string.  |
 | [[trimLeft()|jsToolboxMJK.funcs.trimLeft()]]  | Trims the whitespaces of a string on the left side.  |
