@@ -14,7 +14,24 @@ $jsTB.events.pageLoaded(sender, e);
 | Name  | Type  | Description  |
 | ------------- | ------------- | ------------- |
 | sender  | Object  | The sending object.  |
-| e  | Object  | The event arguments.  |
+| e  | Object  | The event argument.  |
+
+### e
+
+The event argument has the following structure:
+
+#### Methods
+
+##### invokeDefault()
+
+Invokes the default action.
+
+```javascript
+$jsTB.events.pageLoaded = function(sender, e) {
+    e.invokeDefault();
+
+    //TODO
+};
 
 ## Examples
 
