@@ -13,7 +13,7 @@ $jsTB.funcs.invokeArray(func [, args]);
 | Name  | Type  | Description  |
 | ------------- | ------------- | ------------- |
 | func  | Function  | The function to invoke.  |
-| args  | Array  | [OPTIONAL] The options for the function.  |
+| args  | Array  | [OPTIONAL] The arguments for the function.  |
 
 ## Result
 
