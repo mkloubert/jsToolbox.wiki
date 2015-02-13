@@ -2,6 +2,8 @@
 
 Handles the string as format string and returns the formatted version.
 
+The behaviour is similar to the [String.Format()](https://msdn.microsoft.com/en-us/library/System.String.Format%28v=vs.110%29.aspx) method of the [.NET-Framework](https://en.wikipedia.org/wiki/.NET_Framework).
+
 ## Syntax
 
 ```javascript
