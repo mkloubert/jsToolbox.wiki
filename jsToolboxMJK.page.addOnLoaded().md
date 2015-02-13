@@ -76,7 +76,7 @@ $jsTB.page.addOnLoaded(function(JSTB, ctx) {
 });
 ```
 
-##### clearVar([opts])
+##### clearVars([opts])
 
 Removes all variables.
 
