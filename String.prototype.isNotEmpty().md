@@ -20,9 +20,9 @@ var s2 = ' ';
 var s3 = 'TM';
 
 // (false)
-var res1 = s1.isEmpty();
+var res1 = s1.isNotEmpty();
 // (true)
-var res2 = s2.isEmpty();
+var res2 = s2.isNotEmpty();
 // (true)
-var res3 = s3.isEmpty();
+var res3 = s3.isNotEmpty();
 ```
