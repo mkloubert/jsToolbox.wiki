@@ -13,7 +13,7 @@ $jsTB.page.addOnLoaded(action [, actionState [, opts]];
 | Name  | Type  | Description  |
 | ------------- | ------------- | ------------- |
 | action  | Function  | The action to invoke.  |
-| actionState  | mixed  | The additional object / value for the action to submit.  |
+| actionState  | mixed  | [OPTIONAL] The additional object / value for the action to submit.  |
 | opts  | Object  | [OPTIONAL] Additional options.  |
 
 ## Result
