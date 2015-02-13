@@ -39,6 +39,7 @@ $jsTB.events.pageLoaded = function(sender, e) {
 var oldEvent = $jsTB.funcs.pageLoaded;
 
 $jsTB.events.pageLoaded = function(sender, e) {
+    // better way is to call 'e.invokeDefault()'
     oldEvent(sender, e);
 
     //TODO
