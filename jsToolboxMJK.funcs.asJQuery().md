@@ -2,13 +2,11 @@
 
 Returns an object as jQuery selector.
 
-
 ## Syntax
 
 ```javascript
 $jsTB.funcs.asJQuery(obj);
 ```
-
 
 ## Parameters
 
@@ -16,11 +14,9 @@ $jsTB.funcs.asJQuery(obj);
 | ------------- | ------------- | ------------- |
 | obj  | Object  | The object to convert.  |
 
-
 ## Result
 
 The object as selector or the object itself if it is already a jQuery object.
-
 
 ## Examples
 
