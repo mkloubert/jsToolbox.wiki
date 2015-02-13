@@ -8,7 +8,6 @@ Is fired when page was completely loaded.
 $jsTB.events.pageLoaded(sender, e);
 ```
 
-
 ## Parameters
 
 | Name  | Type  | Description  |
@@ -32,6 +31,7 @@ $jsTB.events.pageLoaded = function(sender, e) {
 
     //TODO
 };
+```
 
 ## Examples
 
