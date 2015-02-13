@@ -31,7 +31,60 @@ function (sender, ctx) {
 
 ### ctx
 
-The `ctx` parameter has the follwoing structure:
+The `ctx` parameter has the following structure:
+
+#### Methods
+
+##### addVar(name, val [, opts])
+
+Adds a new getter property to `ctx.vars`.
+
+###### Parameters
+
+| Name  | Type  | Description  |
+| ------------- | ------------- | ------------- |
+| name  | String  | The name of the new property.  |
+| val  | mixed  | The value or function that returns it.  |
+| opts  | Object  | [OPTIONAL] Additional options.  |
+
+###### Example
+
+```javascript
+// first action to invoke
+$jsTB.page.addOnLoaded(function(JSTB, ctx) {
+    ctx.addVar('myVar1', 'TM')
+       .addVar('myVar2', function() {
+                             return 5979;
+                         })
+       .addVar('myVar3', function() {
+                             return function(s) {
+                                 return s.toLowerCase();
+                             };
+                         });
+});
+
+// the second one AFTER the first one
+$jsTB.page.addOnLoaded(function(JSTB, ctx) {
+    // 'TM'
+    alert(ctx.vars.myVar1);
+
+    // 5979
+    alert(ctx.vars.myVar2);
+
+    // 'mk'
+    alert(ctx.vars.myVar3('MK'));
+});
+```
+
+##### clearVar([opts])
+
+Removes all variables.
+
+###### Parameters
+
+| Name  | Type  | Description  |
+| ------------- | ------------- | ------------- |
+| opts  | Object  | [OPTIONAL] Additional options.  |
 
 #### Properties
 
