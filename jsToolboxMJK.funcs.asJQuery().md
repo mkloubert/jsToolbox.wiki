@@ -31,6 +31,6 @@ var obj2 = '#MK';
 // obj1 itself
 var jq1 = $jsTB.funcs.asJQuery(obj1);
 
-// $('#MK');
+// $('#MK')
 var jq2 = $jsTB.funcs.asJQuery(obj2);
 ```
