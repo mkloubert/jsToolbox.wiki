@@ -16,6 +16,7 @@ String.prototype.format([...args]);
 | ------------- | ------------- | ------------- |
 | args  | mixed  | One or more argument for the format string.  |
 
+
 ## Result
 
 The formatted string.
