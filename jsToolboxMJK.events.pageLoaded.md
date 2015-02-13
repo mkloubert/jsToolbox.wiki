@@ -5,7 +5,7 @@ Is fired when page was completely loaded.
 ## Syntax
 
 ```javascript
-$jsTB.funcs.pageLoaded(sender, e);
+$jsTB.events.pageLoaded(sender, e);
 ```
 
 
@@ -21,7 +21,7 @@ $jsTB.funcs.pageLoaded(sender, e);
 ```javascript
 var oldEvent = $jsTB.funcs.pageLoaded;
 
-$jsTB.funcs.pageLoaded = function(sender, e) {
+$jsTB.events.pageLoaded = function(sender, e) {
     oldEvent(sender, e);
 
     //TODO
