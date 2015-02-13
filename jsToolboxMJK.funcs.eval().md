@@ -20,8 +20,8 @@ The result of the invokation.
 ## Examples
 
 ```javascript
-$jsTB.funcs.eval('alert("This is done globally.")');
+$jsTB.funcs.eval('alert("This is done globally.");');
 
 // 5979
-var res = $jsTB.funcs.eval('5979');
+var res = $jsTB.funcs.eval('5979;');
 ```
