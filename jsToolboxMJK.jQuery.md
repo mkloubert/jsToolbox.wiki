@@ -29,7 +29,7 @@ $jsTB.$;
 ```javascript
 $jsTB.jQuery('#TM .MK').text(23979);
 
-// sorter way
+// shorter way
 $jsTB.$('#TM .YS').text('---');
 ```
 
